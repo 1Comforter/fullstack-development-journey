@@ -1,1 +1,0 @@
-My practical development projects.
